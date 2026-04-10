@@ -1,0 +1,53 @@
+img {
+  width: 40%;
+  border-radius: 5px;
+}
+
+body {
+  background: url(img/State_Flag_of_Super_Earth.webp) no-repeat center fixed;
+  background-size: cover;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+div {
+  background-color: rgb(0, 0, 0, 0.6);
+  color: aqua;
+  border-radius: 25px;
+  max-width: 650px;
+  margin: auto;
+  padding: 20px;
+  font-family: FS-Sinclair;
+  font-size: larger;
+}
+
+.div-1 {
+  color: aqua;
+  margin: auto;
+  font-family: Swiss-721;
+  font-size: large;
+}
+
+.img-1 {
+  width: 50%;
+}
+
+.img-2 {
+  width: 25%;
+}
+
+a {
+  color: yellow;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.TitleGif {
+  width: 70%;
+}
+
+.title {
+  font-family: Chakra-Petch;
+}
